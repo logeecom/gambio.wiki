@@ -16,7 +16,7 @@ To enable the Mollie-specific payment method on Gambio checkout, please click on
 
 By clicking on the Mollie configuration button, you will be redirected back to the Mollie configuration page. Enabled or Disabled flag indicates the status of the payment method inside the Mollie dashboard. To install the payment method, please click on the Install button.
 
-![payment-method-install](https://user-images.githubusercontent.com/6854736/109007821-da120a80-76ac-11eb-83fa-5ded67d22295.png)
+![image](https://user-images.githubusercontent.com/20204230/109661755-99156c80-7b6a-11eb-8f36-04c6f34f3e87.png)
 
 Upon installation, configuration parameters will be shown.
 
