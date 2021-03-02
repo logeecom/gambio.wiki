@@ -4,7 +4,7 @@
 - [Payment Methods](#payment-Methods)
     - [Method does not exist in Gambio](#method-does-not-exist-in-gambio)
 - [Orders](#orders)
-    - [Order status is not updated](#order-status-is-not-updated)
+    - [Order status is not updated](#order-status-is-not-updated-in-my-webshop)
 
 ## General guidelines
 
