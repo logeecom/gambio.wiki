@@ -25,6 +25,7 @@ Here we will guide you through the need to knows about Mollie Gambio module.
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
 - [Shipments](Shipments)
+- [Notification hub](Notification-hub)
 
 ## Developer Guide
 - [Testing webhooks during development](Testing-webhooks-during-development)
