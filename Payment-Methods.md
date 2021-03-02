@@ -20,13 +20,11 @@ By clicking on the Mollie configuration button, you will be redirected back to t
 
 Upon installation, configuration parameters will be shown.
 
-![payment-method-configuration](https://user-images.githubusercontent.com/6854736/109007888-eeee9e00-76ac-11eb-91f8-dddc2ab44c2f.png)
+![image](https://user-images.githubusercontent.com/20204230/109661914-c530ed80-7b6a-11eb-961d-74938d20372d.png)
 
 Please, click on the Edit button if you want to change the payment configuration options.
 
-![payment-method-change-configuration](https://user-images.githubusercontent.com/6854736/109007929-fa41c980-76ac-11eb-9b44-a31a93c4727a.png)
-
-![payment-method-change-configuration-2](https://user-images.githubusercontent.com/6854736/109007982-0b8ad600-76ad-11eb-9d82-8ad352873b62.png)
+![image](https://user-images.githubusercontent.com/20204230/109662056-edb8e780-7b6a-11eb-8b0c-da5cea1cb93f.png)
 
 ## Surcharge
 
