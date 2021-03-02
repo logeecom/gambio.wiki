@@ -6,7 +6,7 @@ If you want to start a refund from the Gambio Backend, the order needs to be pla
 
 When Orders API is used two tabs are available: Items and Amount. In the Items tab, the merchant can enter the qty to refund by listed items from Mollie (products, surcharge, shipping, etc.). 
 
-![mollie-orders-api-refund](https://user-images.githubusercontent.com/6854736/109140055-80691900-775c-11eb-8613-ecc430802851.png)
+![image](https://user-images.githubusercontent.com/20204230/109664440-6b7df280-7b6d-11eb-82fd-dd3d67dc97b7.png)
 
 ## Refunds with Payments API
 
