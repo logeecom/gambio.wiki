@@ -12,6 +12,6 @@ When Orders API is used two tabs are available: Items and Amount. In the Items t
 
 When Payments API is used only the Amount tab is available. In this tab, you can enter the refund amount and optionally the reason why the order is refunded. The refund amount is prepopulated with the maximum amount that can be refunded at the moment of opening the popup.
 
-![mollie-payments-api-refund](https://user-images.githubusercontent.com/6854736/109140417-dccc3880-775c-11eb-9649-8cd1fcedfc2d.png)
+![image](https://user-images.githubusercontent.com/20204230/109664006-02967a80-7b6d-11eb-8676-8dd9b218af70.png)
 
 Once the whole order is refunded, all inputs will be disabled and the Refund button will be removed (just the Close button will be displayed).
