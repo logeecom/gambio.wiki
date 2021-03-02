@@ -20,5 +20,3 @@ Just activate it and you're good to go. (you might need to clear your caches).
 ## Usage
 If enabled and selected by the user, a redirect to the Mollie payment page will happen as soon as the order is being placed.
 The external payment page will then start verifying and executing the payment with Apple Pay.
-
-> Attention - if you want to use Apple Pay as express checkout directly within your shop, please read [Apple Pay Direct](Apple-Pay-Direct).
