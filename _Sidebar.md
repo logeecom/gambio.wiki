@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/wiki/mollie/Shopware/ext/logo.png">]()
+[<img src="https://cdn.mollie.com/assets/favicon.ico">]()
 
 Mollie Module
 =====================
