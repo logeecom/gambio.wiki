@@ -1,18 +1,18 @@
 Mollie Gambio module supports the following payment methods:
 
-- iDEAL
-- Credit card
-- CartaSi & Cartes Bancaires
-- Bancontact
-- Belfius Pay Button
-- ING HomePay
-- KBC/CBC-Betaalknop
-- SOFORT Banking
-- BankTransfer
-- PayPal
-- Paysafecard
-- Przelewy24
-- SEPA bank transfer
-- Klarna
-- Gift cards
-- Apple Pay
+* iDEAL
+* KBC/CBC Payment Button
+* Apple Pay
+* Credit card
+* Bancontact
+* Bank transfer
+* PayPal
+* SOFORT Banking
+* Belfius Pay Button
+* SEPA Direct Debit
+* Klarna Pay later.
+* Klarna Slice it.
+* Gift cards
+* Giropay
+* eps
+* Przelewy24
