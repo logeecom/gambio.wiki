@@ -3,9 +3,7 @@
 - [Finalizing Steps](#3-finalizing-steps)
 
 ## 1. Mollie Account
-First, you need your own Mollie Account.
-
-Go to [Mollie](https://www.mollie.com/signup/) to create your account.
+First, you need your own Mollie Account. If you don't have an account already, please go to [Mollie signup page](https://www.mollie.com/signup/) and create a new account.
 
 ## 2. Install Module
 
