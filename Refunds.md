@@ -1,6 +1,6 @@
 If you want to start a refund from the Gambio Backend, the order needs to be placed using a Mollie payment method and it needs to be paid. Refund is possible from the Mollie payment information block on the order details page.
 
-![mollie-order-block](https://user-images.githubusercontent.com/6854736/109139757-29634400-775c-11eb-806b-5c70480fa93e.png)
+![image](https://user-images.githubusercontent.com/20204230/109663893-e1ce2500-7b6c-11eb-8bc9-a84219485fb2.png)
 
 ## Refunds with Orders API
 
