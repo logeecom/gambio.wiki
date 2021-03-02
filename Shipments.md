@@ -1,4 +1,4 @@
-The Shipments button will be shown in the Mollie payment information block on the order details page only if a payment method using the Orders API is used for its payment.
+The Shipments button will be shown in the Mollie payment information block on the order details page only if an order is placed using the payment method that is used Orders API.
 
 By clicking on the Shipments button, a popup will be shown. Under the Items tab, all items that are not already shipped will be listed. Under the Shipments tab, items that are shipped will be listed.
 
