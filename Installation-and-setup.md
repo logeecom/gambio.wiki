@@ -12,15 +12,15 @@ To install the Mollie module for the Gambio GX3 and GX4 system, you will need to
 ### Download module
 Mollie module for Gambio can be downloaded from the [releases](https://github.com/mollie/gambio/releases) page.
 * For **Gambio 4.1.x - 4.3.x.**
-Download the [latest version](https://github.com/mollie/gambio/releases/latest) of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with 4.1.x - 4.3.x.
+Download the latest version of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with 4.1.x - 4.3.x.
 * For **Gambio 3.5.x - 4.0.x.**
-Download the [latest version](https://github.com/mollie/gambio/releases/tag/v1.0.7) of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with 3.5.x - 4.0.x.
+Download the latest version of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with 3.5.x - 4.0.x.
 * For **Gambio 3.0.x - 3.4.x.**
-Download the [latest version](https://github.com/mollie/gambio/releases/tag/v0.1.8) of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with Gambio 3.0.x - 3.4.x.
+Download the latest version of the module (the '.zip' file) via the [Releases](https://github.com/mollie/gambio/releases) page which is compatible with Gambio 3.0.x - 3.4.x.
 
 
 ### Upload module files
-Copy the all content of the gambio-x.x.x directory from the extracted files to the root of your Gambio store on your web server using your FTP client.
+Copy the all content of the `gambio-x.x.x` directory from the extracted files to the root of your Gambio store on your web server using your FTP client.
 
 ### Clear Gambio cache
 Once all files have been copied to the Gambio store, the store cache should be cleared.
