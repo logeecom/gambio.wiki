@@ -1,1 +1,1 @@
-German Support: meinsupport@mollie.com | International Support: info@mollie.com
+[Mollie support](https://help.mollie.com/hc/en-us) | info@mollie.com
