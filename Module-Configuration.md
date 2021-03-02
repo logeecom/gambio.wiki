@@ -12,8 +12,8 @@ communication from and to Mollie works correctly.
 
 | Configuration | Default | Description |
 | --- | --- | --- |
-| Live API key | - | This is the API key that is used when in production mode (testing mode disabled). You need this if you are in production mode.|
-| Test API key | - | This is the API key that is used when the testing mode is enabled. You need this if you are in testing mode. |
+| Live API key | - | This is the API key that is used when in production mode (testing mode disabled). You need this if you are in production mode. You can find your live Api Key in your [Mollie Profile](https://www.mollie.com/dashboard/developers/api-keys).|
+| Test API key | - | This is the API key that is used when the testing mode is enabled. You need this if you are in testing mode. You can find your test Api Key in your [Mollie Profile](https://www.mollie.com/dashboard/developers/api-keys) |
 | Test mode | NO | This enables or disables the testing mode. If enabled, all payment methods will be shown in your shop and payments will be processed in the Mollie sandbox/testing environment. If disabled (default) your module is in production mode and handles real payments. |
 
 ## Payment Methods
