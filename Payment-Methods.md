@@ -34,11 +34,9 @@ Please, click on the Install button.
 
 ![image](https://user-images.githubusercontent.com/20204230/109662256-25c02a80-7b6b-11eb-874b-4309867d10fe.png)
 
-![surcharge-view](https://user-images.githubusercontent.com/6854736/109008076-2c532b80-76ad-11eb-923b-abc945eb99ff.png)
-
 After the Mollie Payment surcharge is installed and enabled, the surcharge option will be available on the payment method configuration screen.
 
-![surcharge-set](https://user-images.githubusercontent.com/6854736/109008097-3543fd00-76ad-11eb-8001-61f0549d21f0.png)
+![image](https://user-images.githubusercontent.com/20204230/109662392-4ab49d80-7b6b-11eb-8ed5-249b4637bc7b.png)
 
 
 
