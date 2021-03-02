@@ -3,7 +3,7 @@
 - [Surcharge](#surcharge)
 
 ## What Payment Methods are available?
-The plugin will create payment methods for all methods that are allowed and enabled in your Mollie account.
+The plugin will create payment methods for all methods that are available (both enabled and disabled) in your Mollie account.
 
 This means you need to assign the correct "API Key" and a "Test Mode" setting in the plugin before importing payment methods.
 
