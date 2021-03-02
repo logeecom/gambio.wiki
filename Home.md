@@ -7,7 +7,7 @@ Mollie requires no minimum costs, no fixed contracts, no hidden costs. At Mollie
 Here we will guide you through the need to knows about Mollie Gambio module.
 
 ## Installation
-- [Installation](Installation)
+- [Installation and setup](Installation-and-setup)
 
 ## Configuration
 - [Module Configuration](Module-Configuration)
