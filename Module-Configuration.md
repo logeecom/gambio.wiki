@@ -18,7 +18,7 @@ communication from and to Mollie works correctly.
 
 ## Payment Methods
 
-All enabled payment methods have these configuration properties.
+All payment methods have these configuration properties.
 
 | Configuration | Default | Description |
 | --- | --- | --- |
