@@ -25,7 +25,7 @@ All payment methods have these configuration properties.
 | Logo | Default logo imported from Mollie | Upload an image that will be used as a payment method logo on checkout.|
 | Checkout name | - | Define a name for this payment method that will be used on checkout.|
 | Checkout description | - | Define a description text for this payment method that will be used on checkout. |
-| API method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. Klarna payment methods only support Orders API. |
+| API method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. Klarna payment methods only support Order API. |
 | Allow payment to specific countries | All countries supported | Select specific countries from the list which will be supported for this payment method. |
 | Alias for orders overview | - | Specify an alias that will be shown on the orders overview page. |
 | Surcharge | 0 | Specify the extra cost for the payment made with this method in the default currency. If the field is empty, no additional payment costs will be charged to customers. |
