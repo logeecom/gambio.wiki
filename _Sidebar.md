@@ -24,6 +24,7 @@ Mollie Module
 - [Payment Link](Payment-Link)
 - [Refunds](Refunds)
 - [Shipments](Shipments)
+- [Notification hub](Notification-hub)
 
 ## Developer Guide
 - [Testing webhooks during development](Testing-webhooks-during-development)
