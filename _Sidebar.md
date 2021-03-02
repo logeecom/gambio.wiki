@@ -6,7 +6,7 @@ Mollie Module
 [**HOME**](Home)
 
 ## Installation
-- [Installation](Installation)
+- [Installation and setup](Installation-and-setup)
 
 ## Configuration
 - [Module Configuration](Module-Configuration)
