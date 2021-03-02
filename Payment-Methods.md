@@ -32,7 +32,7 @@ To enable surcharge along with the Mollie payment methods, please go to Modules/
 
 Please, click on the Install button.
 
-![surcharge-install](https://user-images.githubusercontent.com/6854736/109008049-21989680-76ad-11eb-8bf9-4f650d14768b.png)
+![image](https://user-images.githubusercontent.com/20204230/109662256-25c02a80-7b6b-11eb-874b-4309867d10fe.png)
 
 ![surcharge-view](https://user-images.githubusercontent.com/6854736/109008076-2c532b80-76ad-11eb-923b-abc945eb99ff.png)
 
