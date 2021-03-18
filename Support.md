@@ -4,7 +4,6 @@ We're always happy to help :)
 You can contact us in one of the following ways:
 
 * Contact us via [Mollie support](https://help.mollie.com/hc/en-us)
-* E-mail [info@mollie.com](mailto:info@mollie.com)
 * Report issue via [Github issue](https://github.com/mollie/orocommerce/issues)
 
 <hr />
