@@ -27,6 +27,8 @@ All payment methods have these configuration properties.
 | Checkout description | - | Define a description text for this payment method that will be used on checkout. |
 | API method | Payment API | Specify either the Payment API or the Order API Platform for handling the transactions. Klarna payment methods only support Order API. |
 | Allow payment to specific countries | All countries supported | Select specific countries from the list which will be supported for this payment method. |
+| Days To Expire | 28 | It is available only when Order API is used. Specify how many days before orders for this method becomes expired. Leave empty to use default expiration (28 days) |
+| Transaction Description | - | It is available only when Payment API is used. The description to be used for payment transaction. These variables are available: {orderNumber}, {storeName}, {customerFirstname}, {customerLastname}, {customerCompany}, and {cartNumber}. |
 | Alias for orders overview | - | Specify an alias that will be shown on the orders overview page. |
 | Surcharge | 0 | Specify the extra cost for the payment made with this method in the default currency. If the field is empty, no additional payment costs will be charged to customers. |
 | Sort order of display in checkout | 0 | The lowest value is displayed first on the checkout screen. |
@@ -57,4 +59,9 @@ Here you will be able to specify the mappings of the Mollie order statuses to th
 | Status Authorized | Authorized (Mollie) | Mapping for the order authorized status. |
 | Status Paid | Paid (Mollie) | Mapping for the order paid status. |
 | Status Refunded | Refunded (Mollie) | Mapping for the order refunded status. |
+
+### Bank transfer
+| Configuration | Default | Description |
+| --- | --- | --- |
+| Days To Expire | 28 | It is available only when Payment API is used. Specify how many days before payments for this method becomes expired. Leave empty to use default expiration (28 days) |
 
