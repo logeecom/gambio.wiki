@@ -34,9 +34,26 @@ Please, click on the Install button.
 
 ![image](https://user-images.githubusercontent.com/20204230/109662256-25c02a80-7b6b-11eb-874b-4309867d10fe.png)
 
-After the Mollie Payment surcharge is installed and enabled, the surcharge option will be available on the payment method configuration screen.
+Mollie Surcharge should be enabled, so the surcharge will be calculated and displayed to the customer.
 
 ![image](https://user-images.githubusercontent.com/20204230/109662392-4ab49d80-7b6b-11eb-8ed5-249b4637bc7b.png)
+
+Mollie Payment surcharge configuration is available on the payment method configuration screen, where it is possible to choose type of surcharge and set surcharge configuration.
+
+Available surcharge types:
+ * No fee
+ * Fixed fee (available fixed amount configuration)
+ * Percentage (available percentage and limit configuration)
+ * Fixed fee and percentage (available fixed amount, percentage and limit configuration)
+
+![image](https://user-images.githubusercontent.com/81744738/161990154-b6d2c4f2-3874-4fe2-8a9b-7bbcf4f6a3d8.png)
+
+If you choose surcharge where limit configuration is available, and leave it blank or set it as zero, the plugin will treat it as there is no surcharge applied to the payment method. It is mandatory to put the 'maximum surcharge' greater than 0 in order to charge customer payment surcharge.
+
+The surcharge amount is displayed to the customer next to the payment method and in summary.
+
+Klarna payment methods do not support surcharges.
+
 
 
 

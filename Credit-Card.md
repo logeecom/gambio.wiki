@@ -1,5 +1,6 @@
 - [Credit Card](#credit-card)
 - [Mollie Components](#mollie-components)
+- [Single Click Payment](#single-click-payment)
 
 The credit card is probably one of the easiest and most commonly used payment methods.
 Using this payment method doesn't require a lot of configuration.
@@ -28,3 +29,14 @@ Validation will happen immediately when the customer tries to submit the credit 
 
 * If everything succeeds, the Mollie plugin will automatically use the entered credit card when the customer places his order.
 * If the data is somehow gone, missing, or invalid, the default payment page of Mollie will be shown, where he can add the credit card data one more time.
+
+#### Single Click Payment
+
+If you want to allow the customer to save their credit card information for future payments, then you should enable "Single Click Payment" in the credit card payment method configuration.
+It is possible to set the credit card approval text and the description that will be displayed when the customer choose to use a saved credit card.
+
+On the checkout page, if credit card payment method is selected, the customer can choose to save credit card information for future purchases or to use saved credit card information.
+
+![image](https://user-images.githubusercontent.com/81744738/161990946-12460890-7e66-4e64-b442-e5ecc0a4fb44.png)
+
+This option on the checkout page is only available if "Mollie components" are enabled and the customer has an account.
